@@ -1,0 +1,25 @@
+#######################################
+# Syntax Coloring Map For Unistep2
+#######################################
+
+#######################################
+# Class
+#######################################
+
+Unistep2_mod	KEYWORD1
+
+#######################################
+# Methods and Functions
+#######################################
+
+run	KEYWORD2
+move	KEYWORD2
+moveTo	KEYWORD2
+currentPosition	KEYWORD2
+stepsToGo	KEYWORD2
+stop	KEYWORD2
+stepDelay   KEYWORD2
+
+#######################################
+# Constants
+#######################################
